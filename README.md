@@ -6,7 +6,7 @@
 *Built at **Coriolis Technologies** · May 21 – July 1, 2025*
 
 [![Report](https://img.shields.io/badge/View%20Project%20Report-302b63?style=for-the-badge&logo=googledocs&logoColor=white)](https://mentoas.in/app/project_showcase/report-demo/0425b558-3494-4860-bef2-0d8ae7ffd5ac/)
-[![PDF](https://img.shields.io/badge/Download%20PDF-302b63?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)]((https://github.com/lsrimathirumala/Multimodal-AI-Evaluation-Pipeline-Project-Report/blob/main/Multimodal_AI_Evaluation_Pipeline_Report.pdf))
+[![PDF](https://img.shields.io/badge/Download%20PDF-302b63?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/lsrimathirumala/Multimodal-AI-Evaluation-Pipeline-Project-Report/blob/main/Multimodal_AI_Evaluation_Pipeline_Report.pdf)
 [![Python](https://img.shields.io/badge/Python-302b63?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-302b63?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
 
@@ -172,7 +172,7 @@ The challenge: building a modular, multimodal system that could reliably extract
 Full internship report covering problem framing, architecture, implementation details, evaluation methodology, and results with screenshots.
 
 👉 **[View Online Report](https://mentoas.in/app/project_showcase/report-demo/0425b558-3494-4860-bef2-0d8ae7ffd5ac/)**
-👉 **[Download PDF]([./reports/coriolis-multimodal-ai-pipeline.pdf](https://github.com/lsrimathirumala/Multimodal-AI-Evaluation-Pipeline-Project-Report/blob/main/Multimodal_AI_Evaluation_Pipeline_Report.pdf))**
+👉 **[Download PDF](https://github.com/lsrimathirumala/Multimodal-AI-Evaluation-Pipeline-Project-Report/blob/main/Multimodal_AI_Evaluation_Pipeline_Report.pdf)**
 
 ---
 
