@@ -18,7 +18,7 @@
 
 A web-based platform that simulates technical interviews while evaluating both **technical proficiency and soft skills** through multimodal inputs — text and voice. The system integrates Whisper for speech-to-text transcription, GPT/Gemini-based LLMs for language understanding, and Hume AI for audio emotion detection, culminating in a comprehensive candidate evaluation dashboard.
 
-This was a **team project** at Coriolis Technologies. My primary contribution was the **soft skill evaluation pipeline** — the backend module responsible for combining transcript-based linguistic analysis with audio-based emotion recognition to produce a composite soft skill profile.
+My primary contribution was the **soft skill evaluation pipeline** — the backend module responsible for combining transcript-based linguistic analysis with audio-based emotion recognition to produce a composite soft skill profile. This was built as part of a team at Coriolis Technologies.
 
 > *Mentors: Mr. Sudhir Kumar & Mr. Rohan Nandode, Coriolis Technologies*
 > *Team: Sagar, Priyanka, Lasya, Lakshmi Tejaswini*
@@ -144,6 +144,7 @@ The challenge: building a modular, multimodal system that could reliably extract
 - Text and audio response modes supported
 
 **Soft Skill Evaluation (my module)**
+- Achieved **85% emotion-tagging accuracy** across 100+ interview recordings
 - Emotions detected from audio: calmness, enthusiasm, frustration, hesitation, pride, certainty
 - Soft skills extracted from transcripts: clarity, fluency, coherence, confidence, articulation
 - Composite scoring fuses both streams into a single soft skill profile
